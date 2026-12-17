@@ -1,11 +1,16 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Zufarbek Bobojonov, full-stack developer in Tashkent. Route: railway engineering 2012, train traffic safety 2016, full-stack training 2023, full-stack developer since 2024.">
+  <img src="assets/banner-light.svg" width="100%" alt="Zufarbek Bobojonov, full-stack developer in Tashkent. Route: railway engineering 2012, train traffic safety 2016, full-stack training 2023, full-stack developer 2024, building MyFinco and a 1C assistant 2026 to 2027.">
 </picture>
 
 I spent seven years at Uzbekistan Railways, finishing as a senior inspector of train traffic safety. Now I build business software, and I still work like an inspector: check every step, leave a record, and assume that whatever can fail will.
 
 My projects are for businesses in Uzbekistan: online sales, legal documents, warehouse stock and training centres.
+
+## Building now
+
+- **MyFinco**, my own product, in development through 2026 and 2027
+- **1C assistant**, for people who work in 1C
 
 ## Selected work
 
